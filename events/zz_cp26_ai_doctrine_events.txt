@@ -1,0 +1,14 @@
+# GENERE par gen_ai.py (CP26) - doctrines IA qui montent avec la difficulte.
+namespace = cp26_ai_doctrine
+
+# Debut de partie + chaque annee : couvre les empires apparus en cours de partie
+# (scission romulienne, Dominion...) et le joueur qui reprend une IA (commande play).
+country_event = {
+	id = cp26_ai_doctrine.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		cp26_apply_ai_doctrine = yes
+	}
+}

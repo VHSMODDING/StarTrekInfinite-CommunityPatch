@@ -18,19 +18,13 @@ wg_subjugation = {
 
 	potential = {
 		has_total_war_cb = no
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 	}
 
 	possible = {
 		from = {
 			is_subject = no
-			OR = {
-				is_country_type = default
-				is_country_type = contender
-			}
+			is_cp26_war_capable_country = yes
 		}
 	}
 

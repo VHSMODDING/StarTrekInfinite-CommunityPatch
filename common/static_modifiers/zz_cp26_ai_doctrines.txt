@@ -1,0 +1,281 @@
+# GENERE par gen_ai.py (CP26) - doctrines IA qui montent avec la difficulte.
+# Un modificateur par empire et par palier. Appliques UNIQUEMENT aux pays IA
+# (voir cp26_apply_ai_doctrine). Enseigne/Cadet : aucun bonus.
+# Palier : 1 Capitaine, 2 Commodore, 3 Amiral, 4 Grand Amiral.
+
+cp26_ai_doctrine_ufop_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.05
+	ship_shield_regen_add_perc = 0.02
+	all_technology_research_speed = 0.025
+}
+
+cp26_ai_doctrine_ufop_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.1
+	ship_shield_regen_add_perc = 0.04
+	all_technology_research_speed = 0.05
+}
+
+cp26_ai_doctrine_ufop_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.15
+	ship_shield_regen_add_perc = 0.06
+	all_technology_research_speed = 0.075
+}
+
+cp26_ai_doctrine_ufop_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.2
+	ship_shield_regen_add_perc = 0.08
+	all_technology_research_speed = 0.1
+}
+
+cp26_ai_doctrine_klingon_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_weapon_damage.dds"
+	ship_weapon_damage = 0.04
+	ship_hull_mult = 0.05
+	army_damage_mult = 0.05
+}
+
+cp26_ai_doctrine_klingon_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_weapon_damage.dds"
+	ship_weapon_damage = 0.08
+	ship_hull_mult = 0.1
+	army_damage_mult = 0.1
+}
+
+cp26_ai_doctrine_klingon_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_weapon_damage.dds"
+	ship_weapon_damage = 0.12
+	ship_hull_mult = 0.15
+	army_damage_mult = 0.15
+}
+
+cp26_ai_doctrine_klingon_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_weapon_damage.dds"
+	ship_weapon_damage = 0.16
+	ship_hull_mult = 0.2
+	army_damage_mult = 0.2
+}
+
+cp26_ai_doctrine_romulan_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_evasion_mult.dds"
+	ship_evasion_mult = 0.05
+	ship_fire_rate_mult = 0.03
+	intel_encryption_add = 1
+}
+
+cp26_ai_doctrine_romulan_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_evasion_mult.dds"
+	ship_evasion_mult = 0.1
+	ship_fire_rate_mult = 0.06
+	intel_encryption_add = 2
+}
+
+cp26_ai_doctrine_romulan_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_evasion_mult.dds"
+	ship_evasion_mult = 0.15
+	ship_fire_rate_mult = 0.09
+	intel_encryption_add = 3
+}
+
+cp26_ai_doctrine_romulan_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_evasion_mult.dds"
+	ship_evasion_mult = 0.2
+	ship_fire_rate_mult = 0.12
+	intel_encryption_add = 4
+}
+
+cp26_ai_doctrine_romulan_republic_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.04
+	ship_evasion_mult = 0.03
+	all_technology_research_speed = 0.02
+}
+
+cp26_ai_doctrine_romulan_republic_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.08
+	ship_evasion_mult = 0.06
+	all_technology_research_speed = 0.04
+}
+
+cp26_ai_doctrine_romulan_republic_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.12
+	ship_evasion_mult = 0.09
+	all_technology_research_speed = 0.06
+}
+
+cp26_ai_doctrine_romulan_republic_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.16
+	ship_evasion_mult = 0.12
+	all_technology_research_speed = 0.08
+}
+
+cp26_ai_doctrine_cardassian_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_armor_mult.dds"
+	ship_armor_mult = 0.05
+	army_defense_damage_mult = 0.05
+	intel_encryption_add = 1
+}
+
+cp26_ai_doctrine_cardassian_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_armor_mult.dds"
+	ship_armor_mult = 0.1
+	army_defense_damage_mult = 0.1
+	intel_encryption_add = 2
+}
+
+cp26_ai_doctrine_cardassian_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_armor_mult.dds"
+	ship_armor_mult = 0.15
+	army_defense_damage_mult = 0.15
+	intel_encryption_add = 3
+}
+
+cp26_ai_doctrine_cardassian_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_armor_mult.dds"
+	ship_armor_mult = 0.2
+	army_defense_damage_mult = 0.2
+	intel_encryption_add = 4
+}
+
+cp26_ai_doctrine_ferengi_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_trade_value_mult.dds"
+	trade_value_mult = 0.05
+	planet_jobs_energy_produces_mult = 0.03
+	ship_evasion_mult = 0.03
+}
+
+cp26_ai_doctrine_ferengi_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_trade_value_mult.dds"
+	trade_value_mult = 0.1
+	planet_jobs_energy_produces_mult = 0.06
+	ship_evasion_mult = 0.06
+}
+
+cp26_ai_doctrine_ferengi_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_trade_value_mult.dds"
+	trade_value_mult = 0.15
+	planet_jobs_energy_produces_mult = 0.09
+	ship_evasion_mult = 0.09
+}
+
+cp26_ai_doctrine_ferengi_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_trade_value_mult.dds"
+	trade_value_mult = 0.2
+	planet_jobs_energy_produces_mult = 0.12
+	ship_evasion_mult = 0.12
+}
+
+cp26_ai_doctrine_dominion_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_starbase_shipyard_build_speed_mult.dds"
+	starbase_shipyard_build_speed_mult = 0.08
+	ship_weapon_damage = 0.04
+	army_damage_mult = 0.05
+}
+
+cp26_ai_doctrine_dominion_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_starbase_shipyard_build_speed_mult.dds"
+	starbase_shipyard_build_speed_mult = 0.16
+	ship_weapon_damage = 0.08
+	army_damage_mult = 0.1
+}
+
+cp26_ai_doctrine_dominion_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_starbase_shipyard_build_speed_mult.dds"
+	starbase_shipyard_build_speed_mult = 0.24
+	ship_weapon_damage = 0.12
+	army_damage_mult = 0.15
+}
+
+cp26_ai_doctrine_dominion_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_starbase_shipyard_build_speed_mult.dds"
+	starbase_shipyard_build_speed_mult = 0.32
+	ship_weapon_damage = 0.16
+	army_damage_mult = 0.2
+}
+
+cp26_ai_doctrine_gorn_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_hull_mult.dds"
+	ship_hull_mult = 0.05
+	ship_armor_mult = 0.04
+	army_damage_mult = 0.06
+}
+
+cp26_ai_doctrine_gorn_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_hull_mult.dds"
+	ship_hull_mult = 0.1
+	ship_armor_mult = 0.08
+	army_damage_mult = 0.12
+}
+
+cp26_ai_doctrine_gorn_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_hull_mult.dds"
+	ship_hull_mult = 0.15
+	ship_armor_mult = 0.12
+	army_damage_mult = 0.18
+}
+
+cp26_ai_doctrine_gorn_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_hull_mult.dds"
+	ship_hull_mult = 0.2
+	ship_armor_mult = 0.16
+	army_damage_mult = 0.24
+}
+
+cp26_ai_doctrine_orion_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_fire_rate_mult.dds"
+	ship_fire_rate_mult = 0.04
+	ship_evasion_mult = 0.04
+	trade_value_mult = 0.03
+}
+
+cp26_ai_doctrine_orion_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_fire_rate_mult.dds"
+	ship_fire_rate_mult = 0.08
+	ship_evasion_mult = 0.08
+	trade_value_mult = 0.06
+}
+
+cp26_ai_doctrine_orion_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_fire_rate_mult.dds"
+	ship_fire_rate_mult = 0.12
+	ship_evasion_mult = 0.12
+	trade_value_mult = 0.09
+}
+
+cp26_ai_doctrine_orion_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_fire_rate_mult.dds"
+	ship_fire_rate_mult = 0.16
+	ship_evasion_mult = 0.16
+	trade_value_mult = 0.12
+}
+
+cp26_ai_doctrine_tholian_1 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.06
+	ship_shield_regen_add_perc = 0.03
+}
+
+cp26_ai_doctrine_tholian_2 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.12
+	ship_shield_regen_add_perc = 0.06
+}
+
+cp26_ai_doctrine_tholian_3 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.18
+	ship_shield_regen_add_perc = 0.09
+}
+
+cp26_ai_doctrine_tholian_4 = {
+	icon = "gfx/interface/icons/modifiers/mod_ship_shield_mult.dds"
+	ship_shield_mult = 0.24
+	ship_shield_regen_add_perc = 0.12
+}
+

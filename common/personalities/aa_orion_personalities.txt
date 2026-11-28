@@ -46,6 +46,7 @@ hegemonic_imperialists_orion = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = orion_syndicate
 		has_country_id = "orion"
 	}

@@ -3,8 +3,11 @@ hegemonic_imperialists_gorn = {
 	# guerre se joue surtout sur combat_bravery / bravery / military_spending.
 	# Bump vs 0.95/1.5 pour pousser l’IA à engager et tenir le combat (premier
 	# peuple ciblé pour tuning « moins seul sur la carte »).
+	# CP26 2026-11-28 : la vraie cause de la passivite etait l'absence de casus belli pour
+	# le type gorn_hegemony (corrige via is_cp26_war_capable_country). Diplomatie
+	# ouverte mais dure : traites possibles quand ca les arrange, jamais d'alliance.
 	aggressiveness = 2.0
-	trade_willingness = 0.1
+	trade_willingness = 0.5
 	bravery = 1.85
 	combat_bravery = 2.05
 
@@ -12,12 +15,12 @@ hegemonic_imperialists_gorn = {
 	# The Gorn remain militaristic, but now reserve enough of their economy to expand.
 	colony_spending = 0.85
 
-	federation_acceptance = -999
-	nap_acceptance = -999
-	commercial_pact_acceptance = -999
-	research_agreement_acceptance = -999
-	share_warp_agreement_acceptance = -999
-	defensive_pact_acceptance = -999
+	federation_acceptance = -999		# jamais dans une federation
+	nap_acceptance = -40				# treve possible face a plus fort qu'eux
+	commercial_pact_acceptance = -10	# commercent si c'est rentable
+	research_agreement_acceptance = -60
+	share_warp_agreement_acceptance = -50
+	defensive_pact_acceptance = -150
 	migration_pact_acceptance = -999
 
 	advanced_start_chance = 50
@@ -39,7 +42,7 @@ hegemonic_imperialists_gorn = {
 		opportunist = no
 		slaver = no
 		uplifter = no
-		purger = yes
+		purger = no			# predateurs territoriaux, pas exterminateurs
 		displacer = yes
 		dominator = yes
 		infiltrator = no
@@ -52,6 +55,7 @@ hegemonic_imperialists_gorn = {
 
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		OR = {
 			is_country_type = contender
 			is_country_type = gorn_hegemony

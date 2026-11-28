@@ -1,0 +1,17 @@
+# CP26 - Types d'empire autorises a utiliser les casus belli / buts de guerre "classiques"
+# (revendication, humiliation, assujettissement, occupation forcee).
+#
+# Avant : seuls default et contender etaient acceptes -> Gorn, Orion, Ferengi et Dominion
+# n'avaient AUCUN casus belli utilisable et l'IA ne pouvait jamais declarer de guerre
+# d'elle-meme (d'ou des Gorn "gentils" malgre aggressiveness = 2.0).
+# Ajouter ici tout nouveau type d'empire jouable/majeur.
+is_cp26_war_capable_country = {
+	OR = {
+		is_country_type = default
+		is_country_type = contender
+		is_country_type = gorn_hegemony
+		is_country_type = orion_syndicate
+		is_country_type = ferengi_alliance
+		is_country_type = cp26_dominion
+	}
+}

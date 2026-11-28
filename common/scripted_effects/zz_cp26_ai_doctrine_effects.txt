@@ -1,0 +1,286 @@
+# GENERE par gen_ai.py (CP26) - doctrines IA qui montent avec la difficulte.
+
+# Retire toutes les doctrines IA (joueur, difficulte basse, changement d'identite).
+cp26_remove_ai_doctrines = {
+	if = { limit = { has_modifier = cp26_ai_doctrine_ufop_1 } remove_modifier = cp26_ai_doctrine_ufop_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ufop_2 } remove_modifier = cp26_ai_doctrine_ufop_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ufop_3 } remove_modifier = cp26_ai_doctrine_ufop_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ufop_4 } remove_modifier = cp26_ai_doctrine_ufop_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_klingon_1 } remove_modifier = cp26_ai_doctrine_klingon_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_klingon_2 } remove_modifier = cp26_ai_doctrine_klingon_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_klingon_3 } remove_modifier = cp26_ai_doctrine_klingon_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_klingon_4 } remove_modifier = cp26_ai_doctrine_klingon_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_1 } remove_modifier = cp26_ai_doctrine_romulan_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_2 } remove_modifier = cp26_ai_doctrine_romulan_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_3 } remove_modifier = cp26_ai_doctrine_romulan_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_4 } remove_modifier = cp26_ai_doctrine_romulan_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_republic_1 } remove_modifier = cp26_ai_doctrine_romulan_republic_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_republic_2 } remove_modifier = cp26_ai_doctrine_romulan_republic_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_republic_3 } remove_modifier = cp26_ai_doctrine_romulan_republic_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_romulan_republic_4 } remove_modifier = cp26_ai_doctrine_romulan_republic_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_cardassian_1 } remove_modifier = cp26_ai_doctrine_cardassian_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_cardassian_2 } remove_modifier = cp26_ai_doctrine_cardassian_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_cardassian_3 } remove_modifier = cp26_ai_doctrine_cardassian_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_cardassian_4 } remove_modifier = cp26_ai_doctrine_cardassian_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ferengi_1 } remove_modifier = cp26_ai_doctrine_ferengi_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ferengi_2 } remove_modifier = cp26_ai_doctrine_ferengi_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ferengi_3 } remove_modifier = cp26_ai_doctrine_ferengi_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_ferengi_4 } remove_modifier = cp26_ai_doctrine_ferengi_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_dominion_1 } remove_modifier = cp26_ai_doctrine_dominion_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_dominion_2 } remove_modifier = cp26_ai_doctrine_dominion_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_dominion_3 } remove_modifier = cp26_ai_doctrine_dominion_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_dominion_4 } remove_modifier = cp26_ai_doctrine_dominion_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_gorn_1 } remove_modifier = cp26_ai_doctrine_gorn_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_gorn_2 } remove_modifier = cp26_ai_doctrine_gorn_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_gorn_3 } remove_modifier = cp26_ai_doctrine_gorn_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_gorn_4 } remove_modifier = cp26_ai_doctrine_gorn_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_orion_1 } remove_modifier = cp26_ai_doctrine_orion_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_orion_2 } remove_modifier = cp26_ai_doctrine_orion_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_orion_3 } remove_modifier = cp26_ai_doctrine_orion_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_orion_4 } remove_modifier = cp26_ai_doctrine_orion_4 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_tholian_1 } remove_modifier = cp26_ai_doctrine_tholian_1 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_tholian_2 } remove_modifier = cp26_ai_doctrine_tholian_2 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_tholian_3 } remove_modifier = cp26_ai_doctrine_tholian_3 }
+	if = { limit = { has_modifier = cp26_ai_doctrine_tholian_4 } remove_modifier = cp26_ai_doctrine_tholian_4 }
+}
+
+# Scope : country. Donne a une IA la doctrine de son empire au palier de la difficulte.
+cp26_apply_ai_doctrine = {
+	if = {
+		limit = { OR = { is_ai = no is_difficulty < 2 } }
+		cp26_remove_ai_doctrines = yes
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_ufop = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_ufop_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ufop_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_ufop_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ufop_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_ufop_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ufop_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_ufop_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ufop_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_klingon = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_klingon_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_klingon_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_klingon_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_klingon_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_klingon_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_klingon_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_klingon_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_klingon_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_romulan = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_romulan_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_romulan_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_romulan_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_romulan_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_romulan_republic = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_romulan_republic_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_republic_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_romulan_republic_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_republic_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_romulan_republic_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_republic_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_romulan_republic_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_romulan_republic_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_cardassian = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_cardassian_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_cardassian_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_cardassian_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_cardassian_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_cardassian_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_cardassian_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_cardassian_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_cardassian_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_ferengi = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_ferengi_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ferengi_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_ferengi_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ferengi_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_ferengi_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ferengi_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_ferengi_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_ferengi_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_dominion = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_dominion_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_dominion_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_dominion_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_dominion_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_dominion_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_dominion_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_dominion_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_dominion_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_gorn = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_gorn_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_gorn_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_gorn_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_gorn_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_gorn_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_gorn_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_gorn_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_gorn_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_orion = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_orion_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_orion_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_orion_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_orion_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_orion_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_orion_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_orion_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_orion_4 days = -1 }
+		}
+	}
+	else_if = {
+		limit = { cp26_ai_doctrine_empire_tholian = yes }
+		if = {
+			limit = { is_difficulty = 2 NOT = { has_modifier = cp26_ai_doctrine_tholian_1 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_tholian_1 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 3 NOT = { has_modifier = cp26_ai_doctrine_tholian_2 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_tholian_2 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 4 NOT = { has_modifier = cp26_ai_doctrine_tholian_3 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_tholian_3 days = -1 }
+		}
+		if = {
+			limit = { is_difficulty = 5 NOT = { has_modifier = cp26_ai_doctrine_tholian_4 } }
+			cp26_remove_ai_doctrines = yes
+			add_modifier = { modifier = cp26_ai_doctrine_tholian_4 days = -1 }
+		}
+	}
+	else = {
+		cp26_remove_ai_doctrines = yes
+	}
+}

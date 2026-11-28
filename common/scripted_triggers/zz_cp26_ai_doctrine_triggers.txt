@@ -1,0 +1,42 @@
+# GENERE par gen_ai.py (CP26) - doctrines IA qui montent avec la difficulte.
+
+cp26_ai_doctrine_empire_ufop = {
+	has_country_id = "ufop"
+}
+
+cp26_ai_doctrine_empire_klingon = {
+	has_country_id = "klingon"
+}
+
+cp26_ai_doctrine_empire_romulan = {
+	OR = { has_country_id = "romulan" AND = { has_country_id = "cp26_romulan_republic" has_country_flag = cp26_romulan_star_empire_successor } }
+}
+
+cp26_ai_doctrine_empire_romulan_republic = {
+	has_country_id = "cp26_romulan_republic" NOT = { has_country_flag = cp26_romulan_star_empire_successor }
+}
+
+cp26_ai_doctrine_empire_cardassian = {
+	has_country_id = "cardassian"
+}
+
+cp26_ai_doctrine_empire_ferengi = {
+	is_ferengi_empire = yes
+}
+
+cp26_ai_doctrine_empire_dominion = {
+	is_cp26_dominion = yes
+}
+
+cp26_ai_doctrine_empire_gorn = {
+	is_gorn_hegemony = yes
+}
+
+cp26_ai_doctrine_empire_orion = {
+	is_orion_syndicate = yes
+}
+
+cp26_ai_doctrine_empire_tholian = {
+	has_country_id = "tholian"
+}
+

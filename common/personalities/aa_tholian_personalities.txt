@@ -47,6 +47,7 @@ hegemonic_imperialists_tholian = {
 
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = contender
 		has_country_id = "tholian"
 	}

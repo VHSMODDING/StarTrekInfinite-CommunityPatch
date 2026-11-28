@@ -56,7 +56,7 @@ cp26_starfleet_command = {
 		liberator = yes
 		opportunist = no
 		slaver = no
-		uplifter = yes
+		uplifter = no		# Directive Premiere : pas d'ingerence dans le developpement des especes
 		purger = no
 		displacer = no
 		infiltrator = no
@@ -69,6 +69,7 @@ cp26_starfleet_command = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = default
 		has_country_id = "ufop"
 	}
@@ -135,6 +136,7 @@ cp26_klingon_honor_guard = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = default
 		has_country_id = "klingon"
 	}
@@ -202,6 +204,7 @@ cp26_tal_shiar_doctrine = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = default
 		OR = {
 			has_country_id = "romulan"
@@ -271,6 +274,7 @@ cp26_romulan_republic_reformers = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = default
 		has_country_id = "cp26_romulan_republic"
 		NOT = { has_country_flag = cp26_romulan_star_empire_successor }
@@ -338,6 +342,7 @@ cp26_central_command = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_country_type = default
 		has_country_id = "cardassian"
 	}

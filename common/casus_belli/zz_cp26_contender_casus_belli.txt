@@ -2,10 +2,7 @@ cb_claim = {
 	show_in_diplomacy = yes
 	show_notification = no
 	potential = {
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 		NOT = { is_in_federation_with = from }
 	}
 	is_valid = {
@@ -30,10 +27,7 @@ cb_humiliation = {
 	show_in_diplomacy = yes
 	show_notification = no
 	potential = {
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 		NOT = { is_in_federation_with = from }
 	}
 	is_valid = {
@@ -78,10 +72,7 @@ cb_humiliation_animosity = {
 	show_in_diplomacy = yes
 	show_notification = no
 	potential = {
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 		NOT = { is_in_federation_with = from }
 	}
 	is_valid = {
@@ -98,10 +89,7 @@ cb_subjugation = {
 	show_in_diplomacy = yes
 	show_notification = yes
 	potential = {
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 		NOT = { is_in_federation_with = from }
 	}
 	is_valid = {
@@ -114,10 +102,7 @@ cb_subjugation = {
 			overlord = { NOT = { is_same_value = from } }
 		}
 		from = {
-			OR = {
-				is_country_type = default
-				is_country_type = contender
-			}
+			is_cp26_war_capable_country = yes
 			is_subject = no
 		}
 	}
@@ -127,10 +112,7 @@ cb_cp26_forced_occupation = {
 	show_in_diplomacy = yes
 	show_notification = yes
 	potential = {
-		OR = {
-			is_country_type = default
-			is_country_type = contender
-		}
+		is_cp26_war_capable_country = yes
 		NOT = { is_in_federation_with = from }
 	}
 	is_valid = {
@@ -147,10 +129,7 @@ cb_cp26_forced_occupation = {
 		is_subject = no
 		from = {
 			is_subject = no
-			OR = {
-				is_country_type = default
-				is_country_type = contender
-			}
+			is_cp26_war_capable_country = yes
 		}
 	}
 }

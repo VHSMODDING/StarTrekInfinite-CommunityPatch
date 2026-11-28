@@ -46,6 +46,7 @@ cp26_grand_nagus_merchants = {
 	}
 
 	allow = {
+		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		has_country_id = "ferengi"
 	}
 
