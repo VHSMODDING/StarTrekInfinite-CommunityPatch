@@ -59,7 +59,7 @@ cp26_starfleet_command_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -116,7 +116,7 @@ cp26_klingon_honor_guard_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -179,7 +179,7 @@ cp26_tal_shiar_doctrine_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -237,7 +237,7 @@ cp26_romulan_republic_reformers_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -294,7 +294,7 @@ cp26_central_command_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -351,7 +351,7 @@ cp26_grand_nagus_merchants_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }
 
@@ -403,7 +403,7 @@ cp26_dominion_expansionists_veteran = {
 		is_difficulty > 3
 		is_cp26_dominion = yes
 	}
-	weight_modifier = { weight = 10000 }
+	weight_modifier = { weight = 1000000 }
 }
 
 hegemonic_imperialists_gorn_veteran = {
@@ -464,7 +464,7 @@ hegemonic_imperialists_gorn_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }
 
@@ -522,7 +522,7 @@ hegemonic_imperialists_orion_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }
 
@@ -581,7 +581,7 @@ hegemonic_imperialists_tholian_veteran = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }
 

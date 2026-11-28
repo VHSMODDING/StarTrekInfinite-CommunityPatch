@@ -64,6 +64,6 @@ hegemonic_imperialists_gorn = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }

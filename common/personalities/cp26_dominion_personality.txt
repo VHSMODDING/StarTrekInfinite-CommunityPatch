@@ -46,5 +46,5 @@ cp26_dominion_expansionists = {
 		is_difficulty < 4	# CP26 : variante _veteran a partir d'Amiral
 		is_cp26_dominion = yes
 	}
-	weight_modifier = { weight = 10000 }
+	weight_modifier = { weight = 1000000 }
 }

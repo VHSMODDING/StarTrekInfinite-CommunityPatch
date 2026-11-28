@@ -52,6 +52,6 @@ hegemonic_imperialists_orion = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }

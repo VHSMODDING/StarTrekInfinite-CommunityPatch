@@ -861,3 +861,15 @@ CP26_SYNTH_GROUND_ASSAULT_DESC:0 "An A500 rebellion is underway on this planet. 
  # Missing texts
  XL_MAP.004.a:0 "Welcome her to the fleet."
  XL_MAP.004.tt:0 "The D'deridex-class warbird §HI.R.W. Haakona§! joins our fleet near our homeworld."
+ # Daystrom (restaure : localisation_synced/cp26_daystrom_* n'est pas charge par le jeu)
+ tech_cp26_daystrom_institute_desc:0 "The Federation can establish the Daystrom Institute, a premier center for scientific research and development. Unlocks construction of the Daystrom Station megastructure."
+ cp26_daystrom_station_DESC:0 "An orbital research station operated by the Daystrom Institute, pushing the boundaries of Federation science across all disciplines."
+ cp26_daystrom_rift_habitat:0 "Daystrom Rift Habitat"
+ cp26_daystrom_rift_habitat_DESC:0 "An improvised habitat that emerged from the subspace rupture caused by the Daystrom experiment."
+ cp26_daystrom_requires_planet_or_moon:0 "Must be placed in orbit of a planet or moon"
+ cp26_daystrom_requires_non_capital_system:0 "Cannot be placed in the Federation capital system"
+ cp26_daystrom_requires_empty_system:0 "The system must not contain any other megastructure"
+ cp26_daystrom_requires_ufop_system:0 "Must be placed in a system owned by the Federation"
+ cp26_daystrom_requires_no_megastructure:0 "This body already hosts a megastructure"
+ cp26_daystrom_chain_title:0 "Daystrom Project"
+ cp26_daystrom_chain_desc:0 "Research at the Daystrom Station is ongoing. Scientific teams are pushing increasingly unstable protocols, and the situation will need close monitoring."

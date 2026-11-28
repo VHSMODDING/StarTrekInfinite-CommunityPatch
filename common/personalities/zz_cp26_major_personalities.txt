@@ -1,7 +1,9 @@
 # CP26 - Star Trek lore-faithful personalities for the 4 major empires.
 #
 # These personalities override the vanilla ethics-based personality selection
-# by using weight_modifier = 1000 (vanilla majors are typically at weight 50).
+# by using weight_modifier = 1000000. NE PAS BAISSER : la personnalite vanilla
+# machine_intelligence ("Personnalite IA version demo") accepte tout empire default
+# avec un poids de 1000 -> a 1000 contre 1000, tirage a pile ou face.
 # Targeted via has_country_id, so they only activate for the canonical empire.
 #
 # Tuning principles :
@@ -75,7 +77,7 @@ cp26_starfleet_command = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -142,7 +144,7 @@ cp26_klingon_honor_guard = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -216,7 +218,7 @@ cp26_tal_shiar_doctrine = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -281,7 +283,7 @@ cp26_romulan_republic_reformers = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }
 
@@ -348,6 +350,6 @@ cp26_central_command = {
 	}
 
 	weight_modifier = {
-		weight = 1000
+		weight = 1000000
 	}
 }

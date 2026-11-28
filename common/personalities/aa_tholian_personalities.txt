@@ -53,6 +53,6 @@ hegemonic_imperialists_tholian = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }

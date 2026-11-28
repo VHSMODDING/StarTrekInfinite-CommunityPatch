@@ -51,6 +51,6 @@ cp26_grand_nagus_merchants = {
 	}
 
 	weight_modifier = {
-		weight = 10000
+		weight = 1000000
 	}
 }
