@@ -26,7 +26,6 @@ auth_dictatorial_ferengi = {
 				value = "romulan"
 				value = "cardassian"
 				value = "klingon"
-				value = "breen"
 				value = "gorn"
 				value = "orion"
 				value = "tholian"

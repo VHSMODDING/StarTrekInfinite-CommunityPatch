@@ -33,6 +33,4 @@
  NEWORLEANS_MID: "New Orleans"
  
 # Technology
- tech_neworleans: "New Orleans Schematics"
- tech_neworleans_desc: "Medium, §HNew Orleans-class warships§! capable of sending heavy bombardments to enemy fleets and planets."
- TECH_UNLOCK_NEWORLEANS_CONSTRUCTION_TITLE: "§HUnlocks Ship Type:§! New Orleans"
+ tech_neworleans: "New Orleans Schematics"

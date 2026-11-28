@@ -29,7 +29,6 @@ auth_dictatorial_gorn = {
 				value = "cardassian"
 				value = "klingon"
 				value = "tholian"
-				value = "breen"
 				value = "orion"
 				value = "ferengi"
 			}

@@ -23,7 +23,6 @@ auth_dictatorial_orion = {
 				value = "romulan"
 				value = "cardassian"
 				value = "klingon"
-				value = "breen"
 				value = "gorn"
 				value = "tholian"
 				value = "ferengi"

@@ -1,13 +1,15 @@
 spriteTypes = {
 
-	# Override du fond de carte empire  -  GFX_selectionscreen est bake dans le binaire STI.
-	# On redefinit ici avec le sprite vanilla pre_scripted.dds pour garantir l'aspect panel.
-	# Pour customiser: pointer texturefile vers un DDS 262x470 de ton choix dans gfx/interface/empire_selection/
-	corneredTileSpriteType = {
-		name = "GFX_cp26_card_bg"
-		textureFile = "gfx/interface/frontend/pre_scripted.dds"
-		borderSize = { x = 8 y = 8 }
-		effectFile = "gfx/FX/buttonstate_onlydisable.shader"
+	# Ecran de selection d'empire : illustration de fond des cartes.
+	# Le bouton "background" de prescripted_empire_design_entry utilise GFX_selectionscreen avec
+	# themeable = item : le moteur cherche automatiquement GFX_selectionscreen_<theme de l'empire>.
+	# Vanilla fournit ufop / klingon / romulan / cardassian (interface/new_game_setup.gfx).
+	# Pour chaque empire majeur ajoute par CP26, declarer ici son sprite (texture 408x760).
+
+	spriteType = {
+		name = "GFX_selectionscreen_ferengi"
+		texturefile = "gfx/interface/new_game/selectionscreen_ferengi.dds"
+		effectFile = "gfx/FX/sprite_saturate_hover.lua"
 	}
 
 }

@@ -11,8 +11,6 @@
  trait_repugnant_desc:0 "§LThe appearance and customs of this species are considered deeply unpleasant by most others.§!"
  TRAIT_REPUGNANT_EFFECT:0 "£amenities£ Amenities from £job£ Jobs: §R-20%§!"
  trait_eye_for_business_ferengi:0 "Eye for Business"
- trait_eye_for_business_ferengi_desc:0 "§LFerengi are trained from childhood to read a deal, spot a margin, and squeeze value out of any exchange.§!"
  trait_eye_for_business_ferengi_effect_desc:0 "£trade_value£ Trade Value from Pops: §G+1§!\n£job£ Specialist Output: §G+5%§!"
  trait_traditionalists_ferengi:0 "Rules-Bound Culture"
- trait_traditionalists_ferengi_desc:0 "§LFerengi society is shaped by old commercial dogma and ingrained habits that do not always reward open-ended inquiry.§!"
  trait_traditionalists_ferengi_effect_desc:0 "£job_research£ Research from £job£ Jobs: §R-10%§!"

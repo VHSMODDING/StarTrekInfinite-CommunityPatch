@@ -1,3 +1,4 @@
+# Prefixe 00_ : les evenements sont "first loaded wins" -> ce fichier doit etre charge AVANT le vanilla pour remplacer ses ids.
 namespace = anomaly
 
 ship_event = {

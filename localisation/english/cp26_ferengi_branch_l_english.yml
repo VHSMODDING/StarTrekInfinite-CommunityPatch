@@ -123,8 +123,6 @@
 
  cp26_ferengi_trade_forum:0 "Grand Nagus Enclave"
  cp26_ferengi_trade_forum_desc:0 "A Ferengi diplomatic-commercial enclave operating under a direct charter from the Grand Nagus. Trade flows, tariffs disappear, and profit follows."
- cp26_ferengi_mining_consortium:0 "Acquisition Team"
- cp26_ferengi_mining_consortium_desc:0 "Extraction rights, logistics contracts and resale monopolies make this world's ore unusually valuable to outside investors."
  cp26_ferengi_energy_exchange:0 "Quark's Bar"
  cp26_ferengi_energy_exchange_desc:0 "Part bar, part black market, part commodity exchange. The crowd keeps coming, the latinum keeps flowing, and the locals couldn't be happier  -  which is exactly how the Ferengi like it."
  cp26_ferengi_trade_hub_construction:0 "Grand Nagus Enclave Under Construction"

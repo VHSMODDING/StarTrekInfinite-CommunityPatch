@@ -4,13 +4,12 @@
 # country lors du setup_*_capital (days = -1 = permanent).
 #
 # Objectif : donner une raison stratégique de différencier les rencontres avec
-# chacune de ces 4 factions, sans dérégler l'équilibre vanilla.
+# chacune de ces 3 factions, sans dérégler l'équilibre vanilla.
 #
 # Référence lore :
 #   - Gorn       : reptiliens lents et costauds, tactique brutale
 #   - Tholian    : cristallins, boucliers d'énergie supérieurs mais fragiles
 #   - Orion      : pirates rapides, alpha-strike, blindage faible
-#   - Breen      : armes cryo, armure froide épaisse, cadence lente
 
 cp26_minor_gorn_combat_doctrine = {
 	icon = "GFX_modifier_ship_hull"
@@ -38,13 +37,4 @@ cp26_minor_orion_combat_doctrine = {
 	ship_fire_rate_mult = 0.25
 	ship_evasion_add    = 12
 	ship_armor_mult     = -0.15
-}
-
-cp26_minor_breen_combat_doctrine = {
-	icon = "GFX_modifier_ship_armor"
-	icon_frame = 1
-
-	ship_armor_mult     = 0.40
-	ship_weapon_damage  = 0.18
-	ship_fire_rate_mult = -0.10
 }

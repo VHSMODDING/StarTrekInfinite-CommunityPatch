@@ -110,7 +110,7 @@ objectTypes = {
 			texture_diffuse = "windows_02_diffuse.dds"
 			texture_normal = "windows_01_normal.dds"
 			texture_specular = "nospec.dds"
-			shader = "PdxMeshShipTransp"
+			shader = "PdxMeshAlphaAdditive"
 		}
 
 		meshsettings = {
@@ -119,7 +119,7 @@ objectTypes = {
 			texture_diffuse = "FederationStripeDecal.dds"
 			texture_normal = "nonormal.dds"
 			texture_specular = "nospec.dds"
-			shader = "PdxMeshShipTransp"
+			shader = "PdxMeshAlphaBlend"
 		}
 	}
 }

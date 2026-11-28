@@ -3,7 +3,6 @@
  constellation:0 "Constellation"
  constellation_plural:0 "Constellation"
  tech_constellation:0 "Constellation Schematics"
- tech_constellation_desc:0 "Small ship that can easily be mass-produced."
  
  COMBAT_COMPUTER_HRB_ESCORT_DEFAULT_CONSTELLATION: "$COMBAT_COMPUTER_HRB_DEFAULT$ (Escort)"
  COMBAT_COMPUTER_HRB_ESCORT_DEFAULT_CONSTELLATION_DESC: "$COMBAT_COMPUTER_HRB_DEFAULT_DESC$"

@@ -229,8 +229,7 @@ diplomatic_stance = {
 			modifier = {
 				factor = 10000
 				or = {
-				is_romulan = yes
-				has_country_flag = "breen"
+				is_romulan = yes
 				}
 			}
 

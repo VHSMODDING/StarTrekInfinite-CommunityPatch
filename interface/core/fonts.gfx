@@ -680,19 +680,6 @@ bitmapfont_override = {
 		color = -1
 	}
 	bitmapfont_override = {
-		name = "cg_16mbs"
-		ttf_font = "Arimo_regular"
-		ttf_size = "14"
-		vertical_offset = "-1"
-		languages = {
-			"l_english"			# ADDED
-			"l_braz_por"		# ADDED
-			"l_german"			# ADDED
-			"l_french"			# ADDED
-			"l_spanish"			# ADDED
-		}
-	}
-	bitmapfont_override = {
 		name = "hoi_16mbs"
 		ttf_font = "Easter_normal"
 		ttf_size = "13"

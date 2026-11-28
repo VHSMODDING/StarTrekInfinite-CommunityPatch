@@ -82,7 +82,7 @@ objectTypes = {
 			texture_diffuse = "glow_white_diffuse.dds"
 			texture_normal = "glows_normal.dds"
 			texture_specular = "nospec.dds"
-			shader = "PdxMeshShipTransp"
+			shader = "PdxMeshAlphaAdditive"
 		}
 	}
 }
